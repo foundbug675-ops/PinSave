@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinSaver - Pinterest Video Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📌 PinSaver</h1>
+            <p class="tagline">Download Pinterest Videos, Images & GIFs</p>
+        </header>
+
+        <main>
+            <div class="downloader-box">
+                <h2>Paste Pinterest URL Here</h2>
+                <div class="input-group">
+                    <input type="url" id="urlInput" placeholder="https://pin.it/xyz or https://pinterest.com/pin/..." required>
+                    <button id="downloadBtn" class="primary-btn">Download</button>
+                </div>
+                <div id="progress" class="progress hidden">
+                    <div class="progress-bar"></div>
+                    <p>Processing... 0%</p>
+                </div>
+            </div>
+
+            <div id="result" class="result hidden">
+                <!-- Results will appear here -->
+            </div>
+
+            <section class="instructions">
+                <h3>How to Download:</h3>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <p>Copy the Pinterest video/image URL</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <p>Paste it in the box above</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <p>Click Download and save your file</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features">
+                <h3>Features:</h3>
+                <ul>
+                    <li>✅ Download HD videos (up to 1080p)</li>
+                    <li>✅ Save images in original quality</li>
+                    <li>✅ Animated GIF support</li>
+                    <li>✅ No login required</li>
+                    <li>✅ Works on mobile & desktop</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>⚠️ For personal use only. Respect copyright.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
